@@ -223,3 +223,6 @@ data/raw/
 
 # IDE
 .idea/
+
+# Local backtest output
+data/backtest/
